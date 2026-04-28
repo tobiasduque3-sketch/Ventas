@@ -1,9 +1,5 @@
-import SalesForm from "@/components/SalesForm";
+import QuickSaleDashboard from "@/components/QuickSaleDashboard";
 
 export default function Home() {
-  return (
-    <main className="min-h-screen bg-background text-foreground">
-      <SalesForm />
-    </main>
-  );
+  return <QuickSaleDashboard />;
 }
